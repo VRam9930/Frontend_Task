@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🎉 User Profiles Application
 
 A professionally built, production-ready React application for managing user profiles with complete CRUD functionality, responsive design, and performance optimizations.
@@ -172,3 +173,6 @@ Built with modern React best practices and optimized for performance.
 **Status**: ✅ Production Ready  
 **Last Updated**: October 24, 2025  
 **Version**: 1.0.0
+=======
+# Frontend_Task
+>>>>>>> d89850097eed383843939fe69ffeec7fcc472e28
